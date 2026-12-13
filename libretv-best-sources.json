@@ -1,0 +1,14 @@
+{
+  "name": "LibreTV 精选高速高清源（2026-12-13 本机实测）",
+  "version": 2,
+  "sources": [
+    { "name": "🎬360资源·实测720P最快", "url": "https://360zyzz.com/api.php/provide/vod" },
+    { "name": "🎬暴风资源·实测720P", "url": "https://bfzy2.tv/api.php/provide/vod" },
+    { "name": "🎬光速资源", "url": "https://api.guangsuapi.com/api.php/provide/vod" },
+    { "name": "虎牙资源", "url": "https://www.huyaapi.com/api.php/provide/vod" },
+    { "name": "🎬豪华资源·备用", "url": "https://hhzyapi.com/api.php/provide/vod" },
+    { "name": "优质资源·1080宽银幕", "url": "https://api.yyzy-tv.vip/inc/apijson.php" },
+    { "name": "🎬非凡资源·1080宽银幕", "url": "https://api.ffzyapi.com/api.php/provide/vod" }
+  ],
+  "liveSources": []
+}
